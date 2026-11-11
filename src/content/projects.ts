@@ -23,7 +23,7 @@ export const projects: Project[] = [
   {
     name: 'Innovation, Science and Economic Development Canada (ISED)',
     role: 'Senior Full Stack Developer',
-    period: 'Nov 2024 \u2013 Current',
+    period: 'Nov 2024 \u2013 Oct 2026',
     summary:
       'Built a reporting portal for financial institutions to flag discrepancies in corporate registry data, integrating with Salesforce to auto-create investigation tickets. Used Apache Solr for fast search across a very large dataset and remediated security findings from static analysis.',
     tags: ['Java', 'Spring Boot', 'React', 'Salesforce API', 'Apache Solr'],
