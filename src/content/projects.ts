@@ -21,6 +21,14 @@ export const featuredProject: Project = {
 
 export const projects: Project[] = [
   {
+    name: 'Roche Canada',
+    role: 'Senior Full Stack Developer',
+    period: 'Oct 2026 \u2013 Current',
+    summary:
+      'Working with Roche\u2019s Canadian team on navify\u00ae Mutation Profiler, an oncology research system used worldwide. My focus is the performance, reliability, and high availability of the Java microservices on AWS.',
+    tags: ['Java', 'Spring Boot', 'PostgreSQL', 'AWS', 'ActiveMQ'],
+  },
+  {
     name: 'Innovation, Science and Economic Development Canada (ISED)',
     role: 'Senior Full Stack Developer',
     period: 'Nov 2024 \u2013 Oct 2026',
